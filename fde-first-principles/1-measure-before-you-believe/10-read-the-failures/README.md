@@ -1,7 +1,7 @@
 # Day 10 · Read the failures, not the averages
 
 <!-- learn:status -->
-**Status:** ⏳ open · attempt 25 · dropped 2026-11-28 · ship by Sun 29 Nov, 05:00 · project 1, step 10
+**Status:** ⏳ open · attempt 26 · dropped 2026-11-30 · ship by Tue 1 Dec, 05:00 · project 1, step 10
 <!-- /learn:status -->
 
 > **First-principles question:** Why does it fail, and which fix matters most?
